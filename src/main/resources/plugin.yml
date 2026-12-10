@@ -1,0 +1,5 @@
+name: LuckyBlock
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+description: A yellow Lucky Block with a white '?'. Craft it from gold ingots and a dropper, place it and break it for a random reward.
